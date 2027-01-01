@@ -1,12 +1,12 @@
 {
-  "recorded_at_asia_taipei": "2027-01-02T05:27:18.636727+08:00",
+  "recorded_at_asia_taipei": "2027-01-02T05:40:49.042914+08:00",
   "status": "failure",
   "event_name": "schedule",
-  "run_id": "53202099807",
+  "run_id": "53203719960",
   "run_attempt": "1",
   "workflow": "DK Lotto Official Data Pipeline",
   "ref": "refs/heads/main",
-  "sha": "0dfe1cd00f600e72513e6761fd98f60b9e3224b4",
+  "sha": "5501836a3c1a6926c84f6883958cff04b2de2c32",
   "repository": "wagram0958/stock-project",
-  "run_url": "https://github.com/wagram0958/stock-project/actions/runs/53202099807"
+  "run_url": "https://github.com/wagram0958/stock-project/actions/runs/53203719960"
 }
